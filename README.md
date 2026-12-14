@@ -2,7 +2,7 @@
 
 [English](#quantitative-audit-2026)
 
-Dos artículos de **Zahra Moradi** sobre la evaluación fuera de muestra de modelos para oro y el efecto de los costos de financiación en estrategias de seguimiento de tendencia. Investigación con fines educativos. Las comprobaciones de ejecución se hicieron en demo, sin arriesgar capital real.
+Dos artículos de **[Zahra Moradi (@Zahraaa88)](https://github.com/Zahraaa88)** sobre la evaluación fuera de muestra de modelos para oro y el efecto de los costos de financiación en estrategias de seguimiento de tendencia. Investigación con fines educativos. Las comprobaciones de ejecución se hicieron en demo, sin arriesgar capital real.
 
 ## Artículos y resultados
 
@@ -31,7 +31,7 @@ Moradi, Zahra (2026). Cita el título del artículo correspondiente y enlaza su 
 
 [Español](#auditoría-cuantitativa-2026)
 
-Two articles by **Zahra Moradi** examine out-of-sample model performance on gold and the effect of financing costs on trend following. Educational research. Execution checks used a demo account with no real capital at risk.
+Two articles by **[Zahra Moradi (@Zahraaa88)](https://github.com/Zahraaa88)** examine out-of-sample model performance on gold and the effect of financing costs on trend following. Educational research. Execution checks used a demo account with no real capital at risk.
 
 ## Articles and results
 

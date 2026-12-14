@@ -1,6 +1,6 @@
 # Donchian 55/20 Passed on ETFs and Failed on Broker Swaps: Execution Economics of Multi-Week Trend Following
 
-**Author:** Zahra Moradi
+**Author:** [Zahra Moradi (@Zahraaa88)](https://github.com/Zahraaa88)
 **Date:** December 2026
 **Status:** Research audit. No live capital was deployed. Educational only. Not financial advice.
 

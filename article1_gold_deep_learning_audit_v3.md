@@ -1,6 +1,6 @@
 # Why a Single Volatility Feature Outperformed a Six-Network Deep Ensemble: A Pre-Registered Audit of Hourly Gold
 
-**Author:** Zahra Moradi
+**Author:** [Zahra Moradi (@Zahraaa88)](https://github.com/Zahraaa88)
 **Date:** December 2026
 **Status:** Research audit. No live capital was deployed. Educational only. Not financial advice.
 
