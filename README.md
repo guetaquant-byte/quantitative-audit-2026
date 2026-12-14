@@ -8,8 +8,8 @@ Dos artículos de **[Zahra Moradi (@Zahraaa88)](https://github.com/Zahraaa88)** 
 
 | Artículo | Diseño | Resultado |
 | --- | --- | --- |
-| [Oro y aprendizaje profundo](article1_gold_deep_learning_audit_v3.md) | Oro horario, validación walk-forward de 2022 a 2026, con 2022–2024 reservados para evaluación fuera de muestra | AUC direccional inferior a 0,50 en los tres años reservados. El indicador ATR obtuvo un AUC medio de 0,637 frente a 0,621 del ensamble para rupturas de volatilidad. |
-| [Donchian 55/20 y costos de CFD](article2_trend_following_broker_economics_v3.md) | Simulación de cinco ETF, escenario con costos de CFD observados en demo y extensión a 11 criptoactivos | Los ETF superaron por poco el umbral inicial (Sharpe 0,302 frente a 0,300). Con los swaps de demo, el Sharpe cayó a −0,286. En cripto, la caída máxima fue de −46,32 % y llegó a −42,63 % con swaps en cero. |
+| [Oro y aprendizaje profundo](article1_gold_deep_learning_audit_v3.md) · [Leer en Gueta Quant](https://guetaquant.com/blog/oro-aprendizaje-profundo-auditoria/) | Oro horario, validación walk-forward de 2022 a 2026, con 2022–2024 reservados para evaluación fuera de muestra | AUC direccional inferior a 0,50 en los tres años reservados. El indicador ATR obtuvo un AUC medio de 0,637 frente a 0,621 del ensamble para rupturas de volatilidad. |
+| [Donchian 55/20 y costos de CFD](article2_trend_following_broker_economics_v3.md) · [Leer en Gueta Quant](https://guetaquant.com/blog/donchian-55-20-costos-cfd/) | Simulación de cinco ETF, escenario con costos de CFD observados en demo y extensión a 11 criptoactivos | Los ETF superaron por poco el umbral inicial (Sharpe 0,302 frente a 0,300). Con los swaps de demo, el Sharpe cayó a −0,286. En cripto, la caída máxima fue de −46,32 % y llegó a −42,63 % con swaps en cero. |
 
 ## Cómo interpretar los resultados
 
@@ -37,8 +37,8 @@ Two articles by **[Zahra Moradi (@Zahraaa88)](https://github.com/Zahraaa88)** ex
 
 | Article | Design | Result |
 | --- | --- | --- |
-| [Gold and deep learning](article1_gold_deep_learning_audit_v3.md) | Hourly gold, 2022–2026 walk-forward evaluation, with 2022–2024 held out during development | Directional AUC stayed below 0.50 in all three held-out years. The ATR feature averaged 0.637 AUC versus 0.621 for the ensemble on volatility breakouts. |
-| [Donchian 55/20 and CFD costs](article2_trend_following_broker_economics_v3.md) | Five-ETF simulation, demo CFD financing scenario, and an 11-asset crypto extension | The ETF basket narrowly cleared its initial gate (Sharpe 0.302 versus 0.300). Under the demo swap schedule, Sharpe fell to −0.286. Crypto maximum drawdown was −46.32%, and reached −42.63% with swaps set to zero. |
+| [Gold and deep learning](article1_gold_deep_learning_audit_v3.md) · [Read on Gueta Quant](https://guetaquant.com/blog/oro-aprendizaje-profundo-auditoria/) | Hourly gold, 2022–2026 walk-forward evaluation, with 2022–2024 held out during development | Directional AUC stayed below 0.50 in all three held-out years. The ATR feature averaged 0.637 AUC versus 0.621 for the ensemble on volatility breakouts. |
+| [Donchian 55/20 and CFD costs](article2_trend_following_broker_economics_v3.md) · [Read on Gueta Quant](https://guetaquant.com/blog/donchian-55-20-costos-cfd/) | Five-ETF simulation, demo CFD financing scenario, and an 11-asset crypto extension | The ETF basket narrowly cleared its initial gate (Sharpe 0.302 versus 0.300). Under the demo swap schedule, Sharpe fell to −0.286. Crypto maximum drawdown was −46.32%, and reached −42.63% with swaps set to zero. |
 
 ## How to interpret the results
 
